@@ -91,7 +91,7 @@ function showResult() {
     optionElement.style.display = 'none';
   });
   scoreElement.innerHTML = `You Scored ${score} out of ${quizData.length} !!`;
-  scoreElement.style.display = 'block';
+  scoreElement.style.display = 'grid';
   restartButton.hidden = false;
   // celebrate 4 or 5 right answers; a lower score gets no effect
   if (score / quizData.length >= 0.8) throwConfetti();
