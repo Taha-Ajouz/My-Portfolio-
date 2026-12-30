@@ -597,7 +597,7 @@ footer {
 /* Bigger text on phones (everything sized in rem grows with this) */
 @media (max-width: 600px) {
   html {
-    font-size: 125%;
+    font-size: 100%;
   }
 
   nav ul {
@@ -626,7 +626,7 @@ footer {
 /* A tall phone where the browser still reports a wide page:
    use the one-column layout, sized from the screen width */
 @media (pointer: coarse) and (min-width: 600px) and (max-aspect-ratio: 3/5) {
-  html { font-size: 5.2vw; }
+  html { font-size: 3.7vw; }
 
   nav { flex-direction: column; gap: 1vw; padding: 2vw 3vw; }
   nav ul { list-style: none; gap: 1vw; }
@@ -635,7 +635,7 @@ footer {
   .hero { flex-direction: column-reverse; text-align: center; padding-top: 32vw; }
   .hero-left { order: 2; flex: none; width: 100%; }
   .hero-right { order: 1; flex: none; display: flex; justify-content: center; }
-  .hero .hero-right img { width: 75vw; max-width: none; }
+  .hero .hero-right img { width: 52vw; max-width: none; }
   .hero-left h1 { font-size: 2.2rem; }
   .hero-left .gradient-text,
   .hero-left .hero-about { font-size: 1rem; max-width: none; }
@@ -645,10 +645,17 @@ footer {
   h2 { font-size: 1.8rem; }
 
   .projects-grid { grid-template-columns: 1fr; }
-  .project-image { max-width: none; height: 40vw; animation: none; }
+  .project-image { max-width: none; height: 28vw; animation: none; }
   .projects-section .project-image { background: #fff; }
   .projects-section .project-image img { object-fit: contain; }
 
   .scroll-up { width: 2.4rem; height: 2.4rem; padding: 0; line-height: 2.4rem; }
   footer { padding-bottom: 3.5rem; }
+}
+
+/* Normal phone mode: a slightly smaller photo */
+@media (max-width: 600px) {
+  .hero .hero-right img {
+    width: 210px;
+  }
 }
