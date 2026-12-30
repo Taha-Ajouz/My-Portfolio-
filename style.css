@@ -659,3 +659,51 @@ footer {
     width: 210px;
   }
 }
+
+/* Personal project icons: whole icon on a matching background */
+.projects-section .project-image.personal {
+  background: #19242d;
+}
+
+.projects-section .project-image.personal img {
+  object-fit: contain;
+  padding: 14%;
+}
+
+/* Phones: two cards side by side */
+@media (max-width: 600px), (pointer: coarse) and (min-width: 600px) and (max-aspect-ratio: 3/5) {
+  .projects-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.7rem;
+  }
+
+  .section.work-section,
+  .section.projects-section {
+    padding-left: 4%;
+    padding-right: 4%;
+  }
+
+  .project-card {
+    padding: 0.6rem;
+  }
+
+  .project-card .project-image {
+    height: auto;
+    aspect-ratio: 4 / 3;
+    margin-bottom: 0.6rem;
+  }
+
+  .project-card h3 {
+    font-size: 0.95rem;
+    overflow-wrap: anywhere;
+  }
+
+  .project-card .work-tech {
+    font-size: 0.75rem;
+    line-height: 1.4;
+  }
+
+  .work-logo img {
+    padding: 8px;
+  }
+}
