@@ -536,3 +536,60 @@ footer {
     margin-inline: auto;
   }
 }
+
+/* The site is dark: tell the browser so it doesn't recolor it */
+:root {
+  color-scheme: dark;
+}
+
+/* Phones: smoother, more compact */
+@media (max-width: 600px) {
+  .project-image {
+    animation: none; /* no constant pulsing */
+    height: 140px;
+  }
+
+  .section {
+    padding: 56px 6%;
+    scroll-margin-top: 50px; /* headings stay below the menu */
+  }
+
+  .contact-section {
+    scroll-margin-top: 50px;
+  }
+
+  h2 {
+    font-size: 1.8rem;
+  }
+
+  .projects-grid {
+    gap: 16px;
+  }
+
+  .project-card {
+    padding: 16px;
+  }
+}
+
+/* Touch screens: don't leave things stuck enlarged after a tap */
+@media (hover: none) {
+  .project-card:hover,
+  .skill-badge:hover,
+  .btn:hover,
+  .gradient-text:hover,
+  .scroll-up:hover,
+  nav ul li a:hover {
+    transform: none;
+  }
+}
+
+/* Show whole project icons in the shorter phone cards */
+@media (max-width: 600px) {
+  .projects-section .project-image {
+    background: #fff;
+  }
+
+  .projects-section .project-image img {
+    object-fit: contain;
+  }
+}
