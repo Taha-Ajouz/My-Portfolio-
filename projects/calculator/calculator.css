@@ -1,0 +1,137 @@
+.calculator_container {
+  display: flex;
+  justify-content: center;
+  height: 100vh;
+  align-items: center;
+}
+
+.calculator {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  background-color: #f5f5f5;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgb(0, 0, 0, 0.1);
+  max-width: 500px;
+  width: 100%;
+}
+
+h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+input {
+  margin: 10px;
+  padding: 10px;
+  font-size: 24px;
+  border-radius: 5px;
+  border: none;
+  box-shadow: 0px 2px 5px rgb(0, 0, 0, 0.1);
+}
+input:focus {
+  outline: none;
+}
+.buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+button {
+  background-color: black;
+  color: white;
+  font-size: 28px;
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  box-shadow: 0px 2px 5px rgb(0, 0, 0, 0.1);
+  border: none;
+  cursor: pointer;
+  opacity: 0.8;
+  transition: all 0.2s ease-in-out;
+  margin: 10px;
+  padding: 10px;
+  
+}
+button:hover {
+  opacity: 1;
+}
+#ad {
+  background-color: orange;
+}
+#multiply {
+  background-color: rgb(47, 47, 243);
+}
+#subtract {
+  background-color: rgb(5, 5, 207);
+}
+
+#divide {
+  background-color: rgb(9, 157, 9);
+}
+#result {
+  font-size: 36px;
+  font-weight: bold;
+  text-align: center;
+}
+
+#taha {
+  border: 1px solid;
+  border-color: rgb(0, 0, 0, 0.1);
+  padding: 10px;
+  border-radius: 40px;
+}
+
+#clear {
+  padding: 5px;
+  text-align: center;
+  font-size: 15px;
+  border-radius: 15px;
+ 
+}
+
+/* Responsive fixes */
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+.calculator_container {
+  height: auto;
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding: 16px;
+}
+h2 {
+  font-size: clamp(1.5rem, 7vw, 2rem);
+  text-align: center;
+}
+input {
+  width: 100%;
+  max-width: 320px;
+  min-width: 0;
+  font-size: 18px;
+  margin: 8px 0;
+}
+.buttons {
+  gap: clamp(8px, 3vw, 20px);
+  margin: 10px 0;
+}
+.buttons button {
+  width: clamp(52px, 16vw, 68px);
+  height: clamp(52px, 16vw, 68px);
+  margin: 0;
+}
+#result {
+  max-width: 100%;
+  min-height: 1.4em;
+  overflow-wrap: anywhere;
+  font-size: clamp(1.4rem, 7vw, 2.25rem);
+}
+#clear {
+  width: auto;
+  height: auto;
+  padding: 12px 28px;
+}

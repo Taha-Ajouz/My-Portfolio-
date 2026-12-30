@@ -1,0 +1,90 @@
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f5f5f5;
+}
+
+.quiz {
+  max-width: 500px;
+  width: 100%;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #b7acac;
+  padding: 20px;
+}
+
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.option{
+  width: 48%;
+  margin: 1%;
+  padding: 10px;
+  border: none;
+  color: white;
+  background-color: green;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.option:hover{
+  background-color: rgb(15, 164, 15);
+}
+
+#score{
+  font-size: 15px;
+  font-weight: bold;
+  text-align: center;
+  display: none;
+  margin-bottom: 15px;
+}
+
+/* Responsive fixes */
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+.container {
+  height: auto;
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding: 16px;
+}
+.quiz h2 {
+  margin-top: 0;
+  font-size: clamp(1.2rem, 5.5vw, 1.6rem);
+}
+.options {
+  gap: 10px;
+}
+.option {
+  flex: 1 1 200px;
+  width: auto;
+  margin: 0;
+  min-height: 48px;
+  font-size: 1rem;
+}
+#score {
+  font-size: 1.3rem;
+}
+#restart {
+  display: block;
+  margin: 0 auto;
+  padding: 12px 28px;
+  border: 0;
+  border-radius: 5px;
+  background: green;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+}
+#restart[hidden] {
+  display: none;
+}
