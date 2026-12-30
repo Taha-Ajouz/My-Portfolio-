@@ -1,20 +1,17 @@
 {
   "files": {
-    "main.css": "./static/css/main.a85064ec.css",
-    "main.js": "./static/js/main.c7c5ce18.js",
+    "main.css": "./static/css/main.ce8fca7b.css",
+    "main.js": "./static/js/main.b25fa03c.js",
     "static/media/thanitjanuary2022_57.jpg": "./static/media/thanitjanuary2022_57.47c67b833be801c5e00d.jpg",
     "static/media/eeb718f1-a947-4011-90ad-0fd144bf7080.jpg": "./static/media/eeb718f1-a947-4011-90ad-0fd144bf7080.c6b5ae5f14ae1d351a6d.jpg",
-    "static/media/cart.png": "./static/media/cart.a4c069419a2a669984c4.png",
     "static/media/logo-removebg-preview.png": "./static/media/logo-removebg-preview.052e53ab640d8f95c8aa.png",
     "static/media/org.jpg": "./static/media/org.1b87f3bc25f87df1ac4e.jpg",
-    "static/media/title.jpg": "./static/media/title.8f0aa248464d52fb0641.jpg",
-    "static/media/search.png": "./static/media/search.6ed3feda09e1c50c7b6d.png",
     "index.html": "./index.html",
-    "main.a85064ec.css.map": "./static/css/main.a85064ec.css.map",
-    "main.c7c5ce18.js.map": "./static/js/main.c7c5ce18.js.map"
+    "main.ce8fca7b.css.map": "./static/css/main.ce8fca7b.css.map",
+    "main.b25fa03c.js.map": "./static/js/main.b25fa03c.js.map"
   },
   "entrypoints": [
-    "static/css/main.a85064ec.css",
-    "static/js/main.c7c5ce18.js"
+    "static/css/main.ce8fca7b.css",
+    "static/js/main.b25fa03c.js"
   ]
 }

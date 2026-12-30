@@ -43,6 +43,10 @@ let score = 0;
 function setQuestion() {
   const currentQuestion = quizData[questionIndex];
   questionElement.innerHTML = currentQuestion.question;
+  document.querySelector('#counter').textContent =
+    `Question ${questionIndex + 1} of ${quizData.length}`;
+  document.querySelector('#bar').style.width =
+    `${(questionIndex / quizData.length) * 100}%`;
   optionElement.forEach((optionElement, index) => {
     optionElement.innerHTML = currentQuestion.options[index];
   });
@@ -53,21 +57,36 @@ optionElement.forEach((optionElement, index) => {
   });
 });
 
+// show which answer was right, then move on
 function checkAnswer(optionIndex) {
-  const currentQuestion = quizData[questionIndex];
-  if (optionIndex === currentQuestion.answer) {
+  const { answer } = quizData[questionIndex];
+  if (optionIndex === answer) {
     score++;
-  }
-  questionIndex++;
-  if (questionIndex < quizData.length) {
-    setQuestion();
   } else {
-    showResult();
+    optionElement[optionIndex].classList.add('wrong');
   }
+  optionElement[answer].classList.add('correct');
+  optionElement.forEach(button => (button.disabled = true));
+
+  setTimeout(() => {
+    optionElement.forEach(button => {
+      button.disabled = false;
+      button.classList.remove('correct', 'wrong');
+      button.blur();
+    });
+    questionIndex++;
+    if (questionIndex < quizData.length) {
+      setQuestion();
+    } else {
+      showResult();
+    }
+  }, 900);
 }
 
 function showResult() {
   questionElement.style.display = 'none';
+  document.querySelector('#counter').textContent = 'Finished';
+  document.querySelector('#bar').style.width = '100%';
   optionElement.forEach((optionElement, index) => {
     optionElement.style.display = 'none';
   });
