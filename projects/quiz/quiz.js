@@ -93,9 +93,27 @@ function showResult() {
   scoreElement.innerHTML = `You Scored ${score} out of ${quizData.length} !!`;
   scoreElement.style.display = 'block';
   restartButton.hidden = false;
+  // celebrate 4 or 5 right answers; a lower score gets no effect
+  if (score / quizData.length >= 0.8) throwConfetti();
+}
+
+function throwConfetti() {
+  const colors = ['#ffd166', '#ef476f', '#06d6a0', '#118ab2', '#ffffff'];
+  for (let i = 0; i < 120; i++) {
+    const piece = document.createElement('i');
+    piece.className = 'confetti';
+    piece.style.left = `${Math.random() * 100}%`;
+    piece.style.background = colors[i % colors.length];
+    piece.style.animationDelay = `${Math.random() * 0.8}s`;
+    piece.style.animationDuration = `${2 + Math.random() * 1.5}s`;
+    piece.style.setProperty('--drift', `${Math.random() * 160 - 80}px`);
+    piece.addEventListener('animationend', () => piece.remove());
+    document.body.appendChild(piece);
+  }
 }
 
 restartButton.addEventListener('click', () => {
+  document.querySelectorAll('.confetti').forEach(piece => piece.remove());
   questionIndex = 0;
   score = 0;
   questionElement.style.display = '';
