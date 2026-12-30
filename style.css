@@ -189,8 +189,8 @@ nav ul li a:hover {
 
 .hero-right img {
   width: 100%;
-  max-width: 400px;
-  border-radius: 50%;
+  max-width: 300px;
+  border-radius: 10%;
   box-shadow: 0 10px 40px rgba(255, 76, 96, 0.3);
 }
 
@@ -423,8 +423,10 @@ footer {
   .hero-right img {
     max-width: 450px; /* smaller image on mobile */
     margin-top: 20px; /* add spacing from text */
-    border-radius: 50%;
-    height: 450px;
+    border-radius: 10%;
+    height: 340px;
+    object-fit: cover; /* crop instead of stretching */
+    object-position: center 35%;
   }
 }
 
@@ -441,5 +443,96 @@ footer {
   .contact-section .floating-bg {
     width: 300%;
     height: 300%;
+  }
+}
+
+/* Phone menu: stack the name above the links so none are cut off */
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+    gap: 6px;
+    padding: 10px 12px;
+  }
+
+  nav ul {
+    list-style: none;
+    gap: 4px;
+  }
+
+  .hero {
+    padding-top: 110px;
+  }
+}
+
+/* Keep "View My Work" in one piece, on its own line */
+.hero-left .gradient-text {
+  display: block;
+}
+
+.hero-left .btn {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+/* Keep the heading clear of the fixed menu on narrow windows */
+@media (max-width: 768px) {
+  .hero {
+    padding-top: 110px;
+  }
+}
+
+/* Profile photo: a true circle at every screen size */
+.hero .hero-right img {
+  width: 360px;
+  max-width: 85vw;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  align-self: center; /* stops the phone layout stretching it */
+  object-fit: cover; /* crop instead of stretching */
+  object-position: center 15%; /* keeps the top of the head in */
+  border-radius: 50%;
+}
+
+/* Leave room so the scroll-up button doesn't cover the footer text */
+@media (max-width: 600px) {
+  footer {
+    padding-bottom: 90px;
+  }
+}
+
+/* Current work section */
+.work-intro {
+  margin-bottom: 30px;
+}
+
+/* Company logos: show the whole logo, not a cropped one */
+.work-logo.dark { background: #19242d; }
+.work-logo.light { background: #fff; }
+
+.work-logo img {
+  object-fit: contain;
+  padding: 18px;
+}
+
+.work-tech {
+  margin-top: 8px;
+  color: #ff4c60;
+  font-weight: 600;
+}
+
+/* Short bio under the headline */
+.hero-left .gradient-text {
+  margin-bottom: 14px;
+}
+
+.hero-left .hero-about {
+  color: #cfcfcf;
+  font-size: 1rem;
+  max-width: 540px;
+}
+
+@media (max-width: 768px) {
+  .hero-left .hero-about {
+    margin-inline: auto;
   }
 }
