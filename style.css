@@ -593,3 +593,39 @@ footer {
     object-fit: contain;
   }
 }
+
+/* Bigger text on phones (everything sized in rem grows with this) */
+@media (max-width: 600px) {
+  html {
+    font-size: 125%;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  nav ul li a {
+    padding: 6px;
+    font-size: 0.85rem;
+  }
+
+  .hero {
+    padding-top: 120px;
+  }
+}
+
+/* Touch screen showing the computer layout ("Desktop site" ticked) */
+@media (pointer: coarse) and (min-width: 700px) and (orientation: portrait) {
+  html {
+    font-size: 135%;
+  }
+}
+
+/* Very narrow phones: keep the menu on one line */
+@media (max-width: 360px) {
+  nav ul li a {
+    padding: 4px;
+    font-size: 0.75rem;
+  }
+}
